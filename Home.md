@@ -7,3 +7,6 @@
 ### 3. ERD
 * [ERD 바로가기](https://github.com/SongHeeL/ec_mall_1/wiki/3.-ERD)
 
+### 4. Use Case
+* [Use Case 바로가기](https://github.com/SongHeeL/ec_mall/wiki/4.-Use-Case)
+
